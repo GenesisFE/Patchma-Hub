@@ -6,6 +6,7 @@
 
 <p align="center">
   <img src="https://i.imgur.com/rlKRsPM.png" alt="HAX" />
+  (v61)
 </p>
 
 ---

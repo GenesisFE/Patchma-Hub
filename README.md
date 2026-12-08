@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/6Tj1x4x.png" alt="HAX" />
-  <br>
-  <em>(v61)</em>
+  <img src="https://i.imgur.com/pa6bpqk.png" alt="HAX" />
 </p>
 
 ---

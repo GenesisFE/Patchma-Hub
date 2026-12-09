@@ -34,12 +34,6 @@ Patchma Hub is licensed under the PolyForm Noncommercial License 1.0.0 with addi
 
 ---
 
-## Credits
-
-- ``@rqz`` Owner, scripter, media producer
-- ``MyWorld`` original creator of Patchma Hub & FDless reanimate
-- ``RejectCharacterDeletions`` not doing shi
-
 ## Socials
 
 - **Youtube:** https://www.youtube.com/channel/UC1-1EmuWIW9svGZBe70J8bA/ (GENESIS-FE)

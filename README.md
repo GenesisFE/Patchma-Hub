@@ -23,9 +23,14 @@ You will find the most recent Patchma Hub version here.
 
 ---
 
+## Credits
+Patchma Hub was created by MyWorld; ownership passed to rqz.
+- MyWorld: original creator of Patchma Hub and FDless reanimate
+- rqz (GENESIS FE): current owner and maintainer
+- Failedmite57926 (basepart) and Jan (hookmetamethod): original rep root no unc method
+
 ## License
-Everything in this repository by rqz originally made by MyWorld is licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE). You may use, copy, modify and share it, but you must keep the copyright notice with it.
-Please also credit rqz and MyWorld in your credits section and change log when you use code from here.
+Patchma Hub is licensed under the PolyForm Noncommercial License 1.0.0 with additional credit terms (see LICENSE). You may use, copy, modify and share it for noncommercial purposes, as long as you keep the license (or its link) and the Required Notice lines with it, and credit rqz (GENESIS FE) and MyWorld in your credits section and change log when you use code from here. Third-party code and techniques credited above are excluded and remain the property of their original authors.
 
 ---
 
